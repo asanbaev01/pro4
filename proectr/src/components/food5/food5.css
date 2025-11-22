@@ -1,0 +1,95 @@
+.food5-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+
+}
+
+.lich2 {
+    position: relative;
+}
+
+.lodo {
+    width: 480px;
+    height: 680px;
+    margin-left: 90px;
+    margin-top: 60px;
+}
+
+.lich {
+    margin-top: 50px;
+    margin-left: 150px;
+
+}
+
+.zada {
+    padding: 15px 15px;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    background: #FED84C;
+    border: none;
+    border-radius: 8px;
+
+}
+
+.vse {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 40px;
+
+
+}
+
+.prov1 {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 180%;
+    letter-spacing: 0px;
+    color: #2E363E;
+
+}
+
+.prov2 {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 180%;
+    letter-spacing: 0px;
+    color: #2E363E;
+
+}
+
+.prov3 {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 180%;
+    letter-spacing: 0px;
+    color: #2E363E;
+
+}
+
+.lia {
+    padding: 10px 10px;
+    background: #2E363E;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    position: absolute;
+    bottom: 150px;
+    left: 150px;
+}
+.vash {
+    padding: 10px 10px; 
+    background: #f5f5f5;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 4px;
+    position: absolute;
+    bottom: 115px;
+    left: 165px;
+}

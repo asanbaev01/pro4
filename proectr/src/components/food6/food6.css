@@ -1,0 +1,93 @@
+.reviews-section {
+  background: #0c1532;
+  padding: 60px 20px;
+  color: white;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.review-card {
+  width: 70%;
+  margin: 0 auto;
+  background: white;
+  color: black;
+  border-radius: 15px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.review-left {
+  width: 55%;
+  text-align: left;
+}
+
+.quote-icon {
+  font-size: 90px;
+  color: #6a5cff;
+  margin-bottom: 10px;
+}
+
+.review-header {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.review-text {
+  line-height: 1.6;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.read-more {
+  color: #6a5cff;
+  font-size: 15px;
+  text-decoration: none;
+  border-bottom: 1px solid #6a5cff;
+}
+
+.review-right {
+  width: 35%;
+  text-align: center;
+}
+
+.review-image {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.client-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.client-city {
+  font-size: 14px;
+  color: #777;
+}
+
+.slider-buttons {
+  margin-top: 25px;
+}
+
+.slider-btn {
+  background: #ffd447;
+  border: none;
+  font-size: 30px;
+  padding: 8px 18px;
+  margin: 0 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}

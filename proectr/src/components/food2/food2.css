@@ -1,0 +1,52 @@
+.banner {
+  position: relative;
+  width: 100%;
+}
+
+.banner-img {
+  width: 100%;
+  display: block;
+}
+
+
+.section {
+  position: absolute;
+  top: -390px;
+  left: 290px;
+  transform: translateY(-50%);
+  color: white;
+  z-index: 5;
+}
+
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.vcus {
+  padding: 6px 15px;
+  border-radius: 6px;
+}
+
+.piro {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.pri {
+  margin: 15px 0;
+}
+
+.toguz {
+  font-size: 14px;
+}
+.pere{
+        background: #FED84C;
+width: 150px;
+height: 48px;
+border: none;
+border-radius: 8px;
+
+}

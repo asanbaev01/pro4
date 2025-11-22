@@ -1,0 +1,87 @@
+
+  .order-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+  }
+
+  .order-subtitle {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 35px;
+  }
+
+  .order-input-block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+
+  .phone-input {
+    width: 280px;
+    height: 48px;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    padding: 0 12px;
+    font-size: 15px;
+    outline: none;
+  }
+
+  .order-btn {
+    background: #ffd447;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .order-btn:hover {
+    background: #ffcc33;
+  }
+
+  .policy-text {
+    color: #777;
+    font-size: 13px;
+  }
+
+  .policy-text a {
+    color: #6a5cff;
+    text-decoration: none;
+  }
+.order-section {
+  background: #0c1532;
+  padding: 120px 20px 120px 20px;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+  position: relative;
+  overflow: hidden; 
+}
+
+
+.cloud-top {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  width: 100%;
+  height: 160px;
+
+  background: url('../../assets/01 1.png') center top / cover no-repeat;
+  z-index: 1;
+}
+
+.order-card {
+  background: white;
+  width: 75%;
+  margin: 0 auto;
+  border-radius: 15px;
+  padding: 50px 30px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  position: relative;
+  z-index: 2; 
+}

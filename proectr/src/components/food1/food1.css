@@ -1,0 +1,49 @@
+.header {
+    background-image: url('../../assets/bg.png');
+    background-size: cover;
+    width: 100%;
+    height: 800px;
+    align-items: center;
+}
+
+.hed3 {
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hed {
+    display: flex;
+    margin-right: 100px;
+    gap: 60px;
+    position: relative;
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    right: 310px;
+    top: 25px;
+}
+
+.sla {
+    padding-left: 100px;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 21px;
+}
+
+.sank {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.ej {
+    font-size: 12px;
+position: absolute;
+top: 30px;
+left: 190px;  
+}
