@@ -1,4 +1,5 @@
 import React from 'react'
+import './App.css'
 import Food1 from './components/food1/Food1'
 import bg from './assets/bg.png'
 import Food2 from './components/food2/Food2'
